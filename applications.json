@@ -21671,6 +21671,25 @@
     },
     {
       "categories" : [
+        "video",
+        "menubar"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python",
+        "swift",
+        "c++"
+      ],
+      "official_site" : "https://github.com/Virtualriotc/Vanish-cam",
+      "repo_url" : "https://github.com/Virtualriotc/Vanish-cam",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Virtualriotc/Vanish-cam/2fb8154/assets/app_preview.jpg"
+      ],
+      "short_description" : "Offline virtual camera that vanishes you from Zoom, Teams, or Google Meet in a 3D volumetric smoke cloud on a peace sign, namaste, or wave gesture.",
+      "title" : "VanishCam"
+    },
+    {
+      "categories" : [
         "audio",
         "productivity"
       ],
